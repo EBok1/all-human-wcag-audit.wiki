@@ -61,3 +61,15 @@ Screen readers hebben een parent nodig om correct te worden aangekondigd.
 
 
 ## Test met de hand 
+**Keyboard:** 
+Tab; kan bij sommige elementen gezien worden, omdat deze van kleur veranderen. Dit is niet te zien bij alle elementen, dus een probleem. 
+
+**Screenreader:**
+verschillende images hebben geen alt text, dus ook een probleem voor mensen die een screen reader gebruiken. 
+
+**Interactive elements:**
+Je kunt duidelijk zien wanneer je ergens op kan drukken, je pijltje wordt een finger pointer en knoppen veranderen van kleur wanneer je er met je muis overheen 'hovered'. 
+
+**Headings and landmarks:**
+Er worden veel div elementen gebruikt wat in code vaak met ander elementen aangegeven zou kunnen worden om de code semantischer te maken. 
+De hiërarchie met de headings h1, enz. wordt niet overal in de code goed gebruikt. 
