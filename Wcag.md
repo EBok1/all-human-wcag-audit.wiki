@@ -37,6 +37,7 @@ Dit kun je oplossen door de kleur van je achtergrond of voorgrond aan te passen 
 De headings; h1, h2, h3, h4, enz. lopen niet op volgorde of er wordt een heading overgeslagen. Een goede structuur maakt het makkelijker om te navigeren over de pagina met ondersteunende middelen. 
 Dit kun je oplossen door de volgorde van je headings aan te passen, zodat deze weer op volgorde staan en/of er geen overgeslagen worden. 
 
+***
 
 **Goede uitkomsten:**
 - Buttons have an accessible name
@@ -62,13 +63,32 @@ Screen readers hebben een parent nodig om correct te worden aangekondigd.
 
 ## Test met de hand 
 **Keyboard:** 
-Tab; kan bij sommige elementen gezien worden, omdat deze van kleur veranderen. Dit is niet te zien bij alle elementen, dus een probleem. 
+
+<img width="835" alt="Schermafbeelding 2023-10-17 om 12 52 11" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/83e55ddc-efca-44e3-93a5-fadef7d2c7a7">
+
+1. Kan bij sommige elementen gezien worden, omdat deze van wit kleur worden. Dit is niet bij alle elementen te zien. Omdat de tekst wit wordt is het slecht leesbaar tegenover de achtergrond. 
+
+<img width="1005" alt="Schermafbeelding 2023-10-17 om 12 59 09" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/cfc0d738-a1e6-44d8-a92f-cd3575efa004">
+
+2. De eerste 4 tabs zijn goed te volgen, daarna zijn deze niet meer zichtbaar bij de icoontjes en gaat de volgorde van Facebook naar Instagram.  
+
+3. Tussen de plaatjes moet je twee keer tappen, dit omdat je op een onzichtbaar element zit. Door deze te verwijderen kun je makkelijker door de website navigeren.  
+
+***
 
 **Screenreader:**
-verschillende images hebben geen alt text, dus ook een probleem voor mensen die een screen reader gebruiken. 
+
+<img width="376" alt="Schermafbeelding 2023-10-17 om 13 09 40" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/9c57b57d-c291-42eb-ae9d-1fa2bafcb422">
+
+De meeste images hebben een duidelijke alt beschrijving behalve de vinkjes onder aan de pagina.  
+
+***
 
 **Interactive elements:**
-Je kunt duidelijk zien wanneer je ergens op kan drukken, je pijltje wordt een finger pointer en knoppen veranderen van kleur wanneer je er met je muis overheen 'hovered'. 
+Je kunt onderscheiden wanneer je ergens op kan drukken en wanneer niet. Dit kun je zien omdat je pijltje een finger pointer wordt en knoppen van kleur veranderen wanneer je er met je muis overheen 'hovered'. 
+Sommige tekst staat in een andere kleur waardoor het duidelijk is dat je hier op kunt klikken. dit is niet overal zo 
+
+***
 
 **Headings and landmarks:**
 Er worden veel div elementen gebruikt wat in code vaak met ander elementen aangegeven zou kunnen worden om de code semantischer te maken. 
