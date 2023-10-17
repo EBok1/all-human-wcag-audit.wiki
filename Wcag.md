@@ -7,32 +7,32 @@
 
 
 **Problemen:**
-- Image elements do not have [alt] attributes
+- _Image elements do not have [alt] attributes_
 
 Image elementen die geen alt hebben kunnen worden genegeerd bij het gebruik van bijvoorbeeld een screen reader. Een korte beschrijving zorgt ervoor dat wanneer een screen reader wordt gebruikt de beschrijving hierbij wordt voorgelezen. 
 Dit kun je oplossen door een duidelijk beschrijving te geven aan een alt. 
 
-- Links do not have a discernible name
+- _Links do not have a discernible name_
 
 Dit betekend dat de link naam niet zichbaar is bij een screen reader of dat er meerdere links zijn met deze naam. 
 Dit kun je oplossen door een naam te geven aan de link. 
 
-- [user-scalable="no"] is used in the meta name="viewport" element or the [maximum-scale] attribute is less than 5
+- _[user-scalable="no"] is used in the meta name="viewport" element or the [maximum-scale] attribute is less than 5_
 
 Op deze manier kunnen mensen niet inzoomen op de website of maar een kleine hoeveelheid. Dit is moeilijk voor slechtziende gebruikers die inzoomen om een pagina goed te kunnen zien. 
 Dit kun je oplossen door de zoom functie aan te zetten. 
 
-- [aria-hidden="true"] elements contain focusable descendents
+- _[aria-hidden="true"] elements contain focusable descendents_
 
 Zorgt ervoor dat deze interactieve elementen niet beschikbaar zijn voor mensen met ondersteunende middelen zoals screen readers. 
 Dit kun je oplossen door... ???
 
-- Background and foreground colors do not have a sufficient contrast ratio
+- _Background and foreground colors do not have a sufficient contrast ratio_
 
 Het contrast is te klein om de tekst goed te kunnen lezen. 
 Dit kun je oplossen door de kleur van je achtergrond of voorgrond aan te passen naar een kleur met een hoger contrast. 
 
-- Heading elements are not in a sequentially-descending order
+- _Heading elements are not in a sequentially-descending order_
 
 De headings; h1, h2, h3, h4, enz. lopen niet op volgorde of er wordt een heading overgeslagen. Een goede structuur maakt het makkelijker om te navigeren over de pagina met ondersteunende middelen. 
 Dit kun je oplossen door de volgorde van je headings aan te passen, zodat deze weer op volgorde staan en/of er geen overgeslagen worden. 
@@ -40,23 +40,23 @@ Dit kun je oplossen door de volgorde van je headings aan te passen, zodat deze w
 ***
 
 **Goede uitkomsten:**
-- Buttons have an accessible name
+- _Buttons have an accessible name_
 
 De button heeft een duidelijke naam bij gebruik van een screen reader. 
 
-- ARIA IDs are unique
+- _ARIA IDs are unique_
 
 De ARIA ID heeft een unieke waarde waardoor deze niet over het hoofd wordt gezien door ondersteunende middelen.
 
-- Document has a <title> element
+- _Document has a <title> element_
 
 De titel geeft de gebruikers van een screen reader een overzicht van de pagina. Gebruikers van een zoekmachine bepalen hiermee of de pagina relevant is voor hun zoekopdracht. 
 
-- Links are distinguishable without relying on color
+- _Links are distinguishable without relying on color_
 
 Links die waarneembaar zijn verbeterd de ervaring voor slechtziende gebruikers. 
 
-- List items (li) are contained within ul, ol or menu parent elements
+- _List items (li) are contained within ul, ol or menu parent elements_
 
 Screen readers hebben een parent nodig om correct te worden aangekondigd. 
 
@@ -80,16 +80,26 @@ Screen readers hebben een parent nodig om correct te worden aangekondigd.
 
 <img width="376" alt="Schermafbeelding 2023-10-17 om 13 09 40" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/9c57b57d-c291-42eb-ae9d-1fa2bafcb422">
 
-De meeste images hebben een duidelijke alt beschrijving behalve de vinkjes onder aan de pagina.  
+De meeste images hebben een duidelijke alt beschrijving behalve de vinkjes onder aan de pagina, hierbij wordt de hele png voorgelezen.  
+
+Er wordt bij een aantal buttons gebruik gemaakt van 'aria-label'. Veel buttons hebben geen 'aria-label' maar een 'class'. 
+
+Alle buttons hebben een 'role'. Deze wordt weer button genoemd dus het is niet duidelijk wat je met de button kan. 
+
+De pagina staat in 'DOM order' want de pagina wordt door de screen reader van boven naar beneden voorgelezen. 
+
+Er wordt gebruik gemaakt van 'aria-hidden: true;' wanneer elemeneten niet zichtbaar zijn op de pagina. Deze worden dan niet voorgelezen. 
 
 ***
 
 **Interactive elements:**
+
+<img width="343" alt="Schermafbeelding 2023-10-17 om 14 11 15" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/64374bee-038e-4d28-9672-8936f3e5f60c">
+
+Sommige tekst staat in een andere kleur waardoor het duidelijk is dat je hier op kunt klikken, dit is niet overal zo.  
 Je kunt onderscheiden wanneer je ergens op kan drukken en wanneer niet. Dit kun je zien omdat je pijltje een finger pointer wordt en knoppen van kleur veranderen wanneer je er met je muis overheen 'hovered'. 
-Sommige tekst staat in een andere kleur waardoor het duidelijk is dat je hier op kunt klikken. dit is niet overal zo 
 
 ***
 
 **Headings and landmarks:**
-Er worden veel div elementen gebruikt wat in code vaak met ander elementen aangegeven zou kunnen worden om de code semantischer te maken. 
-De hiërarchie met de headings h1, enz. wordt niet overal in de code goed gebruikt. 
+De headings lopen van boven naar beneden; h2, h3, h1, h2, h4. Op deze manier is het moeilijk om over de pagina te navigeren wanneer er gebruik wordt gemaakt van ondersteunende middelen. 
