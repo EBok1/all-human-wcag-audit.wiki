@@ -2,7 +2,10 @@
 
 <img width="500" alt="Schermafbeelding 2023-10-18 om 10 59 45" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/f838343a-c4e3-4335-8441-acd8e03bc416">
 
-## 1. Check the contrast for all normal-sized text.
+***
+
+**1. Check the contrast for all normal-sized text.**
+
 Er wordt veel gebruik gemaakt van lichte kleuren op lichte kleuren, hierdoor is het contrast te laag en de tekst niet goed leesbaar. 
 
 De donkere kleuren op lichte kleuren komen wel goed uit.
@@ -15,13 +18,18 @@ De donkere kleuren op lichte kleuren komen wel goed uit.
 
 <img width="400" alt="Schermafbeelding 2023-10-18 om 11 16 17" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/11afdd76-bd12-4cba-bf14-d828e131affe">
 
+***
 
-## 2. Check the contrast for all large-sized text.
+**2. Check the contrast for all large-sized text.**
+
 Bij de grotere kopjes/titels wordt er gebruik gemaakt van zwarte letters met een witte achtergrond, dit is wel goed leesbaar en heeft een hoog contrast. 
 
 <img width="450" alt="Schermafbeelding 2023-10-18 om 11 31 25" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/64a0b922-3624-4d3b-8582-c447dea6ecc0">
 
-## 3. Check the contrast for all icons.
+***
+
+**3. Check the contrast for all icons.**
+
 Bijna alle icoontjes worden afgekeurd, omdat er weer gebruik wordt gemaakt van te lichte kleuren, waardoor er een te laag contrast is. 
 Het winkelmand icoontje wordt wel goedgekeurd, dit omdat hier gebruikt wordt gemaakt van een donker icoon en een lichte achtergrond. 
 
@@ -29,15 +37,24 @@ Het winkelmand icoontje wordt wel goedgekeurd, dit omdat hier gebruikt wordt gem
 
 <img width="400" alt="Schermafbeelding 2023-10-18 om 13 49 02" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/1f16b5af-9c45-4c0c-9de7-f1d11837280e">
 
-## 4. Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.).
+***
+
+**4. Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.).**
+
 Het contrast van de border met de achtergrond is te laag, dit komt omdat de border licht van kleur en dun is. Een lichte kleur op een lichte achtergrond is niet goed zichtbaar. 
 
 <img width="450" alt="Schermafbeelding 2023-10-18 om 14 07 37" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/363f6f7a-079d-48ec-ae40-3d1e2b3f43aa">
 
-## 5. Check text that overlaps images or video.
+***
+
+**5. Check text that overlaps images or video.**
+
 Op deze pagina zijn er geen teksten die over plaatjes of videos heen staan. 
 
-## 6. Check custom ::selection colors.
+***
+
+**6. Check custom ::selection colors.**
+
 Waneer je een tekst selecteert die een andere kleur heeft dan zwart, wordt dit automatsich zwart gekleurd zo is de tekst goed leesbaar. 
 
 <img width="450" alt="Schermafbeelding 2023-10-18 om 14 18 51" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/68d57473-3be7-4b27-96e5-fa20d83e4c4e">
