@@ -15,13 +15,13 @@ De donkere kleuren op lichte kleuren komen wel goed uit.
 
 <img width="500" alt="Schermafbeelding 2023-10-18 om 11 09 35" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/30c6d3fd-f2e0-4abd-9fba-ae46290399fc">
 
-<img width="450" alt="Schermafbeelding 2023-10-18 om 11 11 40" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/787a96d6-f9c9-4404-bb49-85011e560c0b">
+<img width="400" alt="Schermafbeelding 2023-10-18 om 11 11 40" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/787a96d6-f9c9-4404-bb49-85011e560c0b">
 
-<img width="450" alt="Schermafbeelding 2023-10-18 om 11 12 53" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/4c89609c-93b8-4fb7-8150-7444e4e1a6d3">
+<img width="400" alt="Schermafbeelding 2023-10-18 om 11 12 53" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/4c89609c-93b8-4fb7-8150-7444e4e1a6d3">
 
-<img width="450" alt="Schermafbeelding 2023-10-18 om 11 14 07" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/dd460d1f-da01-40b8-a13b-c1c5ddcb1937">
+<img width="400" alt="Schermafbeelding 2023-10-18 om 11 14 07" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/dd460d1f-da01-40b8-a13b-c1c5ddcb1937">
 
-<img width="450" alt="Schermafbeelding 2023-10-18 om 11 16 17" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/11afdd76-bd12-4cba-bf14-d828e131affe">
+<img width="400" alt="Schermafbeelding 2023-10-18 om 11 16 17" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/11afdd76-bd12-4cba-bf14-d828e131affe">
 
 
 ## 2. Check the contrast for all large-sized text.
