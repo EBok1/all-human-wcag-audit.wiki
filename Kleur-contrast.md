@@ -11,7 +11,7 @@ De donkere kleuren op lichte kleuren komen wel goed uit.
 
 <img width="600" alt="Schermafbeelding 2023-10-18 om 10 54 21" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/e3b245f6-00ee-4fdd-b5e1-515c369c939e">
 
-<img width="500" alt="Schermafbeelding 2023-10-18 om 11 09 35" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/30c6d3fd-f2e0-4abd-9fba-ae46290399fc">
+<img width="400" alt="Schermafbeelding 2023-10-18 om 11 09 35" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/30c6d3fd-f2e0-4abd-9fba-ae46290399fc">
 
 <img width="400" alt="Schermafbeelding 2023-10-18 om 11 16 17" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/11afdd76-bd12-4cba-bf14-d828e131affe">
 
