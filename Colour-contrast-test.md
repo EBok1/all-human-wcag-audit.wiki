@@ -8,7 +8,7 @@ Ik heb bij deze deeltaak een colour contrast test uitgevoerd. Ik heb hierbij gek
 
 - Daarentegen vertonen de laatste twee afbeeldingen een probleem met kleurcontrast. In deze gevallen is het contrast tussen de kleuren te zwak. Zowel de tekst als de achtergrond hebben een lichte tint, wat resulteert in een te laag contrastniveau.
 
-<img width="500" alt="Schermafbeelding 2023-10-18 om 11 02 34" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/54dd43e9-56a7-40ce-8299-ed8151ddf318">
+<img width="400" alt="Schermafbeelding 2023-10-18 om 11 02 34" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/54dd43e9-56a7-40ce-8299-ed8151ddf318">
 
 <img width="500" alt="Schermafbeelding 2023-10-18 om 10 54 21" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/e3b245f6-00ee-4fdd-b5e1-515c369c939e">
 
