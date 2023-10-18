@@ -7,13 +7,13 @@ Er wordt veel gebruik gemaakt van lichte kleuren op lichte kleuren, hierdoor is 
 
 De donkere kleuren op lichte kleuren komen wel goed uit.
  
-<img width="650" alt="Schermafbeelding 2023-10-18 om 10 54 21" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/e3b245f6-00ee-4fdd-b5e1-515c369c939e">
+<img width="500" alt="Schermafbeelding 2023-10-18 om 10 54 21" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/e3b245f6-00ee-4fdd-b5e1-515c369c939e">
 
-<img width="500" alt="Schermafbeelding 2023-10-18 om 11 02 34" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/54dd43e9-56a7-40ce-8299-ed8151ddf318">
+<img width="450" alt="Schermafbeelding 2023-10-18 om 11 02 34" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/54dd43e9-56a7-40ce-8299-ed8151ddf318">
 
-<img width="500" alt="Schermafbeelding 2023-10-18 om 11 08 18" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/05fd6c32-957d-49c3-96b2-a8b562b9e120">
+<img width="450" alt="Schermafbeelding 2023-10-18 om 11 08 18" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/05fd6c32-957d-49c3-96b2-a8b562b9e120">
 
-<img width="500" alt="Schermafbeelding 2023-10-18 om 11 09 35" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/30c6d3fd-f2e0-4abd-9fba-ae46290399fc">
+<img width="450" alt="Schermafbeelding 2023-10-18 om 11 09 35" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/30c6d3fd-f2e0-4abd-9fba-ae46290399fc">
 
 <img width="400" alt="Schermafbeelding 2023-10-18 om 11 11 40" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/787a96d6-f9c9-4404-bb49-85011e560c0b">
 
