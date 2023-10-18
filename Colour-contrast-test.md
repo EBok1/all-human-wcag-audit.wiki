@@ -1,14 +1,12 @@
-# A11y guidelines voor colour contrast
-
-<img width="500" alt="Schermafbeelding 2023-10-18 om 10 59 45" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/f838343a-c4e3-4335-8441-acd8e03bc416">
+Ik heb bij deze deeltaak een colour contrast test uitgevoerd. Ik heb hierbij gekeken naar de A11y guidelines.
 
 ***
 
 **1. Check the contrast for all normal-sized text.**
 
-Er wordt veel gebruik gemaakt van lichte kleuren op lichte kleuren, hierdoor is het contrast te laag en de tekst niet goed leesbaar. 
+- In de eerste twee afbeeldingen is duidelijk te zien dat er gebruik is gemaakt van kleurcontrast. De donkere tekst is gemakkelijk leesbaar op de lichte achtergrond.
 
-De donkere kleuren op lichte kleuren komen wel goed uit.
+- Daarentegen vertonen de laatste twee afbeeldingen een probleem met kleurcontrast. In deze gevallen is het contrast tussen de kleuren te zwak. Zowel de tekst als de achtergrond hebben een lichte tint, wat resulteert in een te laag contrastniveau.
 
 <img width="500" alt="Schermafbeelding 2023-10-18 om 11 02 34" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/54dd43e9-56a7-40ce-8299-ed8151ddf318">
 
@@ -22,7 +20,7 @@ De donkere kleuren op lichte kleuren komen wel goed uit.
 
 **2. Check the contrast for all large-sized text.**
 
-Bij de grotere kopjes/titels wordt er gebruik gemaakt van zwarte letters met een witte achtergrond, dit is wel goed leesbaar en heeft een hoog contrast. 
+- Bij titels van een groter formaat worden zwarte letters op een witte achtergrond gebruikt, wat resulteert in goede leesbaarheid en een hoog contrast.
 
 <img width="450" alt="Schermafbeelding 2023-10-18 om 11 31 25" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/64a0b922-3624-4d3b-8582-c447dea6ecc0">
 
@@ -30,8 +28,9 @@ Bij de grotere kopjes/titels wordt er gebruik gemaakt van zwarte letters met een
 
 **3. Check the contrast for all icons.**
 
-Bijna alle icoontjes worden afgekeurd, omdat er weer gebruik wordt gemaakt van te lichte kleuren, waardoor er een te laag contrast is. 
-Het winkelmand icoontje wordt wel goedgekeurd, dit omdat hier gebruikt wordt gemaakt van een donker icoon en een lichte achtergrond. 
+- Het home-icoontje heeft een lichte kleur en een achtergrond die ook licht is, wat resulteert in een bijzonder laag contrast. Hierdoor valt het icoon niet duidelijk op.
+
+- Aan de andere kant valt het winkelmandje wel op, omdat het een donker icoon heeft op een lichte achtergrond, waardoor er een opvallend contrast ontstaat.
 
 <img width="400" alt="Schermafbeelding 2023-10-18 om 13 47 26" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/9f7d7875-6f80-4bc0-9f23-cec73cb6cfbc">
 
@@ -41,7 +40,7 @@ Het winkelmand icoontje wordt wel goedgekeurd, dit omdat hier gebruikt wordt gem
 
 **4. Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.).**
 
-Het contrast van de border met de achtergrond is te laag, dit komt omdat de border licht van kleur en dun is. Een lichte kleur op een lichte achtergrond is niet goed zichtbaar. 
+- Het contrast tussen de rand en de achtergrond is onvoldoende, voornamelijk omdat de rand een lichte kleur heeft en dun is.
 
 <img width="450" alt="Schermafbeelding 2023-10-18 om 14 07 37" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/363f6f7a-079d-48ec-ae40-3d1e2b3f43aa">
 
@@ -49,13 +48,13 @@ Het contrast van de border met de achtergrond is te laag, dit komt omdat de bord
 
 **5. Check text that overlaps images or video.**
 
-Op deze pagina zijn er geen teksten die over plaatjes of videos heen staan. 
+- Deze pagina bevat geen tekst die bovenop afbeeldingen of video's wordt weergegeven. 
 
 ***
 
 **6. Check custom ::selection colors.**
 
-Waneer je een tekst selecteert die een andere kleur heeft dan zwart, wordt dit automatsich zwart gekleurd zo is de tekst goed leesbaar. 
+- Wanneer je tekst selecteert die niet zwart is, wordt deze automatisch zwart gekleurd om de leesbaarheid te verbeteren.
 
 <img width="450" alt="Schermafbeelding 2023-10-18 om 14 18 51" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/68d57473-3be7-4b27-96e5-fa20d83e4c4e">
 
