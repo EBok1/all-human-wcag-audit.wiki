@@ -1,65 +1,79 @@
-## Lighthouse test 
-
-<img width="1438" alt="Schermafbeelding 2023-10-16 om 12 19 56" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/612b95e3-7306-435c-bf8e-1b756b466627">
-<img width="723" alt="Schermafbeelding 2023-10-16 om 12 20 14" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/64b2e347-0d07-4a45-8ee0-450d415324b7">
+Bij deze deeltaak heb ik een WCAG test uitgevoerd, een met lighthouse en een handmatig. Ik heb hierbij gekeken naar de A11y guidelines en naar een artikel van Rob Dodson over How To Do an Accessibility Review. 
+Ik heb er voor gekozen om de [Feestbazaar](https://www.feestbazaar.nl/) website te testen. 
 
 ***
 
+## **Lighthouse test** 
 
-**Problemen:**
-- _Image elements do not have [alt] attributes_
+<img width="800" alt="Schermafbeelding 2023-10-16 om 12 19 56" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/612b95e3-7306-435c-bf8e-1b756b466627">
+
+<img width="600" alt="Schermafbeelding 2023-10-16 om 12 20 14" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/64b2e347-0d07-4a45-8ee0-450d415324b7">
+
+***
+
+**Failed** 
+
+**Image elements do not have [alt] attributes**
 
 Image elementen die geen alt hebben kunnen worden genegeerd bij het gebruik van bijvoorbeeld een screen reader. Een korte beschrijving zorgt ervoor dat wanneer een screen reader wordt gebruikt de beschrijving hierbij wordt voorgelezen. 
 Dit kun je oplossen door een duidelijk beschrijving te geven aan een alt. 
 
-- _Links do not have a discernible name_
+**Links do not have a discernible name**
+
+- De links hebben geen naam. Net als ziende gebruikers moeten schermlezergebruikers weten waar een link naar verwijst. De tekst in de binnenlink biedt deze informatie, maar wordt niet gebruikt als een schermlezer er geen toegang toe heeft. Dit kan opgelost worden door alle links een alt te geven.
 
 Dit betekend dat de link naam niet zichbaar is bij een screen reader of dat er meerdere links zijn met deze naam. 
 Dit kun je oplossen door een naam te geven aan de link. 
 
-- _[user-scalable="no"] is used in the meta name="viewport" element or the [maximum-scale] attribute is less than 5_
+**[user-scalable="no"] is used in the meta name="viewport" element or the [maximum-scale] attribute is less than 5**
 
 Op deze manier kunnen mensen niet inzoomen op de website of maar een kleine hoeveelheid. Dit is moeilijk voor slechtziende gebruikers die inzoomen om een pagina goed te kunnen zien. 
 Dit kun je oplossen door de zoom functie aan te zetten. 
 
-- _[aria-hidden="true"] elements contain focusable descendents_
+**[aria-hidden="true"] elements contain focusable descendents**
 
 Zorgt ervoor dat deze interactieve elementen niet beschikbaar zijn voor mensen met ondersteunende middelen zoals screen readers. 
 Dit kun je oplossen door... ???
 
-- _Background and foreground colors do not have a sufficient contrast ratio_
+**Background and foreground colors do not have a sufficient contrast ratio**
+
+- Achtergrond- en voorgrondkleuren hebben onvoldoende contrastverhouding. Sommige slechtziende mensen ervaren een laag contrast, wat betekent dat er niet veel heldere of donkere gebieden zijn. Tekst die qua luminantie (helderheid) te dicht bij de achtergrond ligt, kan moeilijk leesbaar zijn. Je kunt dit makkelijk oplossen door de kleur te veranderen en gebruik te maken van een color contrast analyzer om zeker te weten dat het contrast nu wel voldoende is.
 
 Het contrast is te klein om de tekst goed te kunnen lezen. 
 Dit kun je oplossen door de kleur van je achtergrond of voorgrond aan te passen naar een kleur met een hoger contrast. 
 
-- _Heading elements are not in a sequentially-descending order_
+**Heading elements are not in a sequentially-descending order**
+
+- De headings staan niet in een logische volgorde. Headings moeten in een geldige logische volgorde staan, wat betekent dat de elementtags h1 tot en met h6 in een opeenvolgend aflopende volgorde moeten verschijnen. Dit kan worden opgelost door bijvoorbeeld de h4s naar h2s te veranderen, aangezien dat de logische opvolging is van een h1.
 
 De headings; h1, h2, h3, h4, enz. lopen niet op volgorde of er wordt een heading overgeslagen. Een goede structuur maakt het makkelijker om te navigeren over de pagina met ondersteunende middelen. 
 Dit kun je oplossen door de volgorde van je headings aan te passen, zodat deze weer op volgorde staan en/of er geen overgeslagen worden. 
 
 ***
 
-**Goede uitkomsten:**
-- _Buttons have an accessible name_
+**Passed**
+
+**Buttons have an accessible name**
 
 De button heeft een duidelijke naam bij gebruik van een screen reader. 
 
-- _ARIA IDs are unique_
+**ARIA IDs are unique**
 
 De ARIA ID heeft een unieke waarde waardoor deze niet over het hoofd wordt gezien door ondersteunende middelen.
 
-- _Document has a <title> element_
+**Document has a <title> element**
 
 De titel geeft de gebruikers van een screen reader een overzicht van de pagina. Gebruikers van een zoekmachine bepalen hiermee of de pagina relevant is voor hun zoekopdracht. 
 
-- _Links are distinguishable without relying on color_
+**Links are distinguishable without relying on color**
 
 Links die waarneembaar zijn verbeterd de ervaring voor slechtziende gebruikers. 
 
-- _List items (li) are contained within ul, ol or menu parent elements_
+**List items (li) are contained within ul, ol or menu parent elements**
 
 Screen readers hebben een parent nodig om correct te worden aangekondigd. 
 
+***
 
 ## Test met de hand 
 **Keyboard:** 
