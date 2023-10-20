@@ -1,4 +1,5 @@
 Tijdens het bespreken van de WCAG heb ik geleerd dat je alleen voor images alt attributes gebruikt, in tegenstelling tot wat ik eerst dacht, namelijk dat je deze voor alle soorten elementen op een webpagina kon toepassen. 
 Om te begrijpen welke benamingen voor verschillende elementen moeten worden gebruikt, werd de [WHATWG-website](https://whatwg.org/) aanbevolen als nuttige bron.
+
 Een ander waardevol inzicht dat ik kreeg, was het belang van het toevoegen van afbeeldingen bij de failed elementen. Deze afbeeldingen dienen als visueel hulpmiddel en helpen anderen die misschien niet bekend zijn met de geteste website om te begrijpen welk specifiek gedeelte van de website wordt bedoeld. 
 Op deze manier zorg je ervoor dat je documentatie duidelijk is voor personen die niet bekend zijn met de website die is getest.  
