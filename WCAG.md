@@ -83,7 +83,9 @@ Screen readers hebben een parent nodig om correct te worden aangekondigd.
 
 <img width="600" alt="Schermafbeelding 2023-10-17 om 12 52 11" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/83e55ddc-efca-44e3-93a5-fadef7d2c7a7">
 
-1. Kan bij sommige elementen gezien worden, omdat deze van wit kleur worden. Dit is niet bij alle elementen te zien. Omdat de tekst wit wordt is het slecht leesbaar tegenover de achtergrond. 
+1. Een zichtbare focusstijl is belangrijk voor de toegankelijkheid, omdat deze gebruikers in staat stelt om duidelijk te zien welk element de focus heeft wanneer ze met behulp van het toetsenbord door de website navigeren. Bij sommige elementen is dit zichtbaar door een witte lijn onder de tekst. Bij veel elementen is dit niet zichtbaar. 
+
+
 
 <img width="1005" alt="Schermafbeelding 2023-10-17 om 12 59 09" src="https://github.com/EBok1/all-human-wcag-audit/assets/144004887/cfc0d738-a1e6-44d8-a92f-cd3575efa004">
 
